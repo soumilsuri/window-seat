@@ -1,0 +1,19 @@
+# Local only
+/context/
+/CLAUDE.md
+CLAUDE.local.md
+/.claude/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Test results
+/eval/results/
+/.window-seat/
+node_modules/

@@ -1,0 +1,13 @@
+{
+  "name": "window-seat",
+  "version": "0.1.0",
+  "description": "Did your AI do what you meant? See what is wrong, in plain words, and have it fixed.",
+  "license": "MIT",
+  "skills": "./skills/",
+  "hooks": "./hooks/codex.json",
+  "author": {
+    "name": "soumilsuri"
+  },
+  "homepage": "https://github.com/soumilsuri/window-seat",
+  "repository": "https://github.com/soumilsuri/window-seat"
+}

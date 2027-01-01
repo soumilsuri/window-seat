@@ -1,0 +1,14 @@
+{
+  "name": "window-seat",
+  "description": "Did your AI do what you meant? See what is wrong, in plain words, and have it fixed.",
+  "owner": {
+    "name": "Window Seat"
+  },
+  "plugins": [
+    {
+      "name": "window-seat",
+      "source": "./",
+      "description": "Did your AI do what you meant? See what is wrong, in plain words, and have it fixed."
+    }
+  ]
+}

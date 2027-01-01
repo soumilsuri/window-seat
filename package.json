@@ -1,0 +1,32 @@
+{
+  "name": "window-seat",
+  "version": "0.1.0",
+  "description": "Did your AI do what you meant? See what is wrong, in plain words, and have it fixed.",
+  "type": "module",
+  "bin": {
+    "window-seat": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "skills",
+    "hooks",
+    "types",
+    ".claude-plugin",
+    ".codex-plugin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "eval": "node eval/run.js"
+  },
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/soumilsuri/window-seat.git"
+  }
+}
